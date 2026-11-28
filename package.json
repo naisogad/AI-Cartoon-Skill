@@ -1,0 +1,14 @@
+{
+  "name": "ai-cartoon-skill",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "templates"
+  ],
+  "scripts": {
+    "dev": "npm --prefix templates run dev",
+    "build": "npm --prefix templates run build",
+    "lint": "npm --prefix templates run lint",
+    "typecheck": "npm --prefix templates run typecheck"
+  }
+}

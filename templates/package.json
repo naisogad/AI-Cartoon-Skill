@@ -19,6 +19,9 @@
     "typescript": "5.9.3"
   },
   "scripts": {
+    "dev": "node studio-proxy.mjs",
+    "build": "remotion bundle src/index.ts --out-dir=build",
+    "lint": "tsc --noEmit",
     "studio": "remotion studio src/index.ts",
     "bundle": "remotion bundle src/index.ts --out-dir=build",
     "still": "remotion still src/index.ts Demo out/demo.jpg --gl=angle --timeout=240000",
